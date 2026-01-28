@@ -1,0 +1,211 @@
+/**
+ * Simple 301 Redirects - Admin Styles
+ *
+ * @package Simple_301_Redirects
+ */
+
+/* Admin content wrapper */
+.s301r-admin-content {
+	margin-top: 20px;
+}
+
+/* Form wrapper */
+.s301r-form-wrapper {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 20px;
+	max-width: 800px;
+}
+
+.s301r-form-wrapper h2 {
+	margin-top: 0;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #c3c4c7;
+}
+
+/* Badges */
+.s301r-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 3px;
+	font-size: 12px;
+	font-weight: 500;
+	line-height: 1.4;
+}
+
+.s301r-badge-301 {
+	background-color: #d1e7dd;
+	color: #0a3622;
+}
+
+.s301r-badge-302 {
+	background-color: #fff3cd;
+	color: #664d03;
+}
+
+.s301r-badge-wildcard {
+	background-color: #e2e3e5;
+	color: #41464b;
+	margin-left: 5px;
+}
+
+/* Status toggle button */
+.s301r-toggle-status {
+	min-width: 80px;
+	text-align: center;
+}
+
+.s301r-status-enabled {
+	background-color: #d1e7dd;
+	border-color: #badbcc;
+	color: #0a3622;
+}
+
+.s301r-status-enabled:hover,
+.s301r-status-enabled:focus {
+	background-color: #badbcc;
+	border-color: #a3cfbb;
+	color: #0a3622;
+}
+
+.s301r-status-disabled {
+	background-color: #f8d7da;
+	border-color: #f5c2c7;
+	color: #842029;
+}
+
+.s301r-status-disabled:hover,
+.s301r-status-disabled:focus {
+	background-color: #f5c2c7;
+	border-color: #f1aeb5;
+	color: #842029;
+}
+
+/* Hit count with reset button */
+.column-hit_count {
+	white-space: nowrap;
+}
+
+.s301r-hit-count {
+	display: inline-block;
+	min-width: 30px;
+}
+
+.s301r-reset-hits {
+	color: #787c82;
+	vertical-align: middle;
+	margin-left: 5px;
+	cursor: pointer;
+}
+
+.s301r-reset-hits:hover {
+	color: #135e96;
+}
+
+.s301r-reset-hits .dashicons {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+}
+
+/* List table adjustments */
+.wp-list-table .column-cb {
+	width: 30px;
+}
+
+.wp-list-table .column-redirect_type {
+	width: 80px;
+}
+
+.wp-list-table .column-hit_count {
+	width: 100px;
+}
+
+.wp-list-table .column-is_enabled {
+	width: 100px;
+}
+
+/* Import/Export section */
+.s301r-import-export-wrapper {
+	display: flex;
+	gap: 30px;
+	flex-wrap: wrap;
+}
+
+.s301r-import-section,
+.s301r-export-section {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 20px;
+	flex: 1;
+	min-width: 300px;
+}
+
+.s301r-import-section h3,
+.s301r-export-section h3 {
+	margin-top: 0;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #c3c4c7;
+}
+
+.s301r-csv-format {
+	background: #f0f0f1;
+	padding: 10px;
+	border-radius: 4px;
+	font-family: monospace;
+	font-size: 12px;
+	overflow-x: auto;
+}
+
+.s301r-csv-format code {
+	display: block;
+	white-space: pre;
+}
+
+/* Settings section */
+.s301r-settings-wrapper {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 20px;
+	max-width: 800px;
+}
+
+.s301r-settings-wrapper h3 {
+	margin-top: 0;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #c3c4c7;
+}
+
+.s301r-htaccess-warning {
+	background: #fff3cd;
+	border: 1px solid #ffecb5;
+	border-radius: 4px;
+	padding: 10px 15px;
+	margin: 10px 0;
+	color: #664d03;
+}
+
+.s301r-htaccess-warning strong {
+	display: block;
+	margin-bottom: 5px;
+}
+
+/* Loading state */
+.s301r-loading {
+	opacity: 0.6;
+	pointer-events: none;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 782px) {
+	.s301r-import-export-wrapper {
+		flex-direction: column;
+	}
+
+	.wp-list-table .column-destination_url {
+		display: none;
+	}
+}

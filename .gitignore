@@ -1,0 +1,24 @@
+# Internal documentation
+project.md
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Build artifacts
+node_modules/
+vendor/
+*.log
+
+# WordPress
+wp-config.php
+wp-content/uploads/
+wp-content/upgrade/

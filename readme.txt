@@ -8,7 +8,7 @@ Stable tag: 1.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-A lightweight, free plugin for managing 301 and 302 redirects. Simple, fast, and completely free with no upsells.
+A lightweight, free plugin by https://www.fulltextmedia.se/ for managing 301 and 302 redirects. Simple, fast, and completely free with no upsells.
 
 == Description ==
 
